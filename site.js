@@ -208,13 +208,117 @@ copy.onclick=async()=>{
 }
 
 // LinkedIn counts both the first and current calendar months.
-const today = new Date()
-const monthsAtLevel = (today.getFullYear()-2025)*12 + today.getMonth()-3 + 1
-const years = Math.floor(monthsAtLevel/12)
-const months = monthsAtLevel%12
-if(monthsAtLevel>0){
-  document.querySelector('#tenure').textContent = [
-    years && years + (years===1?' yr':' yrs'),
-    months && months + (months===1?' mo':' mos')
+const tenure = document.querySelector('#tenure')
+const [startYear, startMonth] = tenure.previousElementSibling.dateTime.split('-').map(Number)
+let tenureTimer
+function updateTenure() {
+  const now = new Date()
+  const currentMonth = now.getMonth() + 1
+  const total = (now.getFullYear() - startYear) * 12 + (currentMonth - startMonth) + 1
+  const years = Math.floor(total / 12)
+  const months = total % 12
+  tenure.textContent = [
+    years && years + (years === 1 ? ' yr' : ' yrs'),
+    months && months + (months === 1 ? ' mo' : ' mos')
   ].filter(Boolean).join(' ')
+  const midnight = new Date(now.getFullYear(), now.getMonth(), now.getDate() + 1)
+  clearTimeout(tenureTimer)
+  tenureTimer = setTimeout(updateTenure, midnight - now)
 }
+updateTenure()
+document.addEventListener('visibilitychange', () => {
+  if (!document.hidden) updateTenure()
+})
+
+// Keep audio silent until the browser allows playback.
+const soundButton = document.querySelector('#sound')
+const AudioEngine = window.AudioContext || window.webkitAudioContext
+let audioContext
+let soundEnabled = true
+try { soundEnabled = localStorage.getItem('sound') !== 'off' } catch {}
+function showSoundState() {
+  soundButton.setAttribute('aria-pressed', String(soundEnabled))
+  soundButton.title = soundEnabled ? 'Mute sound effects' : 'Enable sound effects'
+}
+if (!AudioEngine) soundButton.hidden = true
+showSoundState()
+
+// A brief surface tap followed by a softer, lower impact for switches.
+const taps = {
+  hover:  [[0,  .038, 510, .004]],
+  click:  [[0,  .105, 285, .009]],
+  switch: [[0,  .085, 410, .005], [.022, .085, 215, .010]],
+  open:   [[0,  .110, 250, .010], [.029, .050, 385, .005]],
+  close:  [[0,  .075, 355, .005], [.018, .100, 185, .011]]
+}
+const samples = new Map()
+function tapSample(ctx, name) {
+  if (samples.has(name)) return samples.get(name)
+  const buffer = ctx.createBuffer(1, Math.ceil(ctx.sampleRate * .10), ctx.sampleRate)
+  const data = buffer.getChannelData(0)
+  for (const [delay, volume, frequency, decay] of taps[name]) {
+    let noise = 0
+    const start = Math.round(delay * ctx.sampleRate)
+    for (let i = start; i < data.length; i++) {
+      const t = (i - start) / ctx.sampleRate
+      noise += .38 * (Math.random() * 2 - 1 - noise)
+      const texture = noise * 2.5 * Math.exp(-t / (decay * .65))
+      const body = Math.sin(2 * Math.PI * frequency * t) * Math.exp(-t / decay)
+      data[i] += volume * Math.min(1, t / .0005) * (texture + .65 * body)
+    }
+  }
+  samples.set(name, buffer)
+  return buffer
+}
+
+function enableAudio() {
+  if (!soundEnabled || !AudioEngine) return
+  try {
+    audioContext ??= new AudioEngine()
+    if (audioContext.state === 'suspended') audioContext.resume().catch(()=>{})
+  } catch { /* Audio may be disabled by browser settings. */ }
+}
+document.addEventListener('pointerdown', enableAudio, {passive:true})
+document.addEventListener('keydown', enableAudio)
+
+function playCue(name) {
+  if (!soundEnabled || !audioContext) return
+  const source = audioContext.createBufferSource()
+  source.buffer = tapSample(audioContext, name)
+  source.playbackRate.value = .96 + Math.random() * .08
+  source.connect(audioContext.destination)
+  source.start()
+}
+
+let lastHover = -Infinity
+document.addEventListener('pointerover', event => {
+  if (!soundEnabled || event.pointerType !== 'mouse' || event.buttons) return
+  const control = event.target.closest('a, button, summary')
+  if (!control || control.contains(event.relatedTarget)) return
+  if (audioContext?.state !== 'running' || event.timeStamp - lastHover < 85) return
+  lastHover = event.timeStamp
+  playCue('hover')
+})
+
+document.addEventListener('click', event => {
+  const control = event.target.closest('a, button, summary')
+  if (!control || event.defaultPrevented) return
+  if (control === soundButton) {
+    soundEnabled = !soundEnabled
+    try { localStorage.setItem('sound', soundEnabled ? 'on' : 'off') } catch {}
+    showSoundState()
+    if (!soundEnabled) {
+      audioContext?.close().catch(()=>{})
+      audioContext = undefined
+      return
+    }
+  }
+  enableAudio()
+  if (control.matches('summary')) {
+    playCue(control.parentElement.open ? 'close' : 'open')
+  } else if (control.matches('button') && control !== copy) {
+    playCue('switch')
+  } else {
+    playCue('click')
+  }
+})

@@ -1,148 +1,444 @@
 <!doctype html>
 <html lang="en">
+
 <head>
-<meta name="google-site-verification" content="qhpvld7Dz_kSVRDTWyc41faTZVUlxt1E45JOZA44G2s" />
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Kevin Roa — UX Software Engineer II</title>
-<meta name="description" content="Kevin Roa, UX Software Engineer II at ARGO in Richardson, Texas. Selected projects, background and contact information.">
-<link rel="icon" href="logo.svg">
-<link rel="stylesheet" href="style.css">
-<script>try{if(localStorage.theme==='light')document.documentElement.dataset.theme='light'}catch{}</script>
-<script defer src="site.js"></script>
+  <meta name="google-site-verification" content="qhpvld7Dz_kSVRDTWyc41faTZVUlxt1E45JOZA44G2s" />
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Kevin Roa — UX Software Engineer II</title>
+  <meta name="description"
+    content="Kevin Roa, UX Software Engineer II at ARGO in Richardson, Texas. Selected projects, background and contact information." />
+  <link rel="icon" href="logo.svg" />
+  <link rel="stylesheet" href="style.css" />
+  <script>
+    try {
+      if (localStorage.theme === "light")
+        document.documentElement.dataset.theme = "light";
+    } catch { }
+  </script>
+  <script defer src="site.js"></script>
 </head>
+
 <body id="top">
-<svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-<symbol id="out" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
-<symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m3 6 9 7 9-7"/></symbol>
-<symbol id="gh" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.82-.26.82-.58v-2.25c-3.34.73-4.04-1.42-4.04-1.42-.55-1.4-1.34-1.77-1.34-1.77-1.09-.75.08-.73.08-.73 1.21.09 1.85 1.24 1.85 1.24 1.07 1.84 2.81 1.31 3.5 1 .11-.78.42-1.31.76-1.61-2.67-.3-5.47-1.34-5.47-5.94 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.29-1.55 3.3-1.23 3.3-1.23.66 1.66.24 2.88.12 3.18.77.84 1.23 1.91 1.23 3.22 0 4.61-2.8 5.63-5.48 5.93.43.37.81 1.11.81 2.24v3.31c0 .32.22.69.83.58A12 12 0 0 0 12 .5"/></symbol>
-</svg>
-<header>
-<a href="#top" aria-label="Kevin Roa home"><img src="logo.svg" width="46" alt="KR"></a>
-<nav aria-label="Main">
-<button id="menu" aria-controls="links" aria-expanded="false">Menu</button>
-<div id="links"><a href="#about">About</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#school">School</a><a href="#contact">Contact</a></div>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="out" viewBox="0 0 24 24">
+      <path d="M5 19 19 5M6 5h13v13" />
+    </symbol>
+    <symbol id="mail" viewBox="0 0 24 24">
+      <rect x="2" y="4" width="20" height="16" rx="2" />
+      <path d="m3 6 9 7 9-7" />
+    </symbol>
+    <symbol id="gh" viewBox="0 0 24 24">
+      <path fill="currentColor" stroke="none"
+        d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.82-.26.82-.58v-2.25c-3.34.73-4.04-1.42-4.04-1.42-.55-1.4-1.34-1.77-1.34-1.77-1.09-.75.08-.73.08-.73 1.21.09 1.85 1.24 1.85 1.24 1.07 1.84 2.81 1.31 3.5 1 .11-.78.42-1.31.76-1.61-2.67-.3-5.47-1.34-5.47-5.94 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.29-1.55 3.3-1.23 3.3-1.23.66 1.66.24 2.88.12 3.18.77.84 1.23 1.91 1.23 3.22 0 4.61-2.8 5.63-5.48 5.93.43.37.81 1.11.81 2.24v3.31c0 .32.22.69.83.58A12 12 0 0 0 12 .5" />
+    </symbol>
+  </svg>
+  <header>
+    <a href="#top" aria-label="Kevin Roa home"><img src="logo.svg" width="46" alt="KR" /></a>
+    <nav aria-label="Main">
+      <button id="menu" aria-controls="links" aria-expanded="false">
+        Menu
+      </button>
+      <div id="links">
+        <a href="#about">About</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a
+          href="#skills">Skills</a><a href="#school">School</a><a href="#contact">Contact</a>
+      </div>
 
-<button id="motion" aria-label="Pause motion"><svg viewBox="0 0 24 24"><path class="pause" d="M5 4h5v16H5zm9 0h5v16h-5z"/><path class="play" d="M5 3h3v2h4v2h4v3h4v4h-4v3h-4v2H8v2H5z"/></svg></button>
-<button id="theme" aria-label="Switch to light mode"><svg viewBox="0 0 24 24"><path class="sun" d="M11 0h2v4h-2zm0 20h2v4h-2zM0 11h4v2H0zm20 0h4v2h-4zM3 3h2v2h2v2H5V5H3zm16 0h2v2h-2v2h-2V5h2zM3 19h2v-2h2v2H5v2H3zm14-2h2v2h2v2h-2v-2h-2zM9 6h6v2h2v2h1v4h-1v2h-2v2H9v-2H7v-2H6v-4h1V8h2zm0 3v1H8v4h1v1h1v1h4v-1h1v-1h1v-4h-1V9h-1V8h-4v1z" fill-rule="evenodd"/><path class="moon" d="M10 2H7v2H5v2H3v3H2v7h2v3h3v2h10v-2h3v-3h2v-3h-4v2h-6v-2H9v-3H8V6h2z"/></svg></button>
-</nav>
-</header>
-<main>
-<section class="hero">
-<div>
-<h1>Kevin Roa<span></span></h1>
-<p class="role">UX Software Engineer II at <strong>ARGO</strong></p>
-<div class="location"><svg viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg>Richardson, TX</div>
-<div class="social">
-<a href="https://github.com/Kevin-Roa"><svg><use href="#gh"/></svg>GitHub</a>
-<a href="https://www.linkedin.com/in/kevinroa"><svg viewBox="0 0 24 24" class="solid"><path fill-rule="evenodd" d="M1 1h22v22H1zM4 9h3v11H4zm1.5-5a1.8 1.8 0 1 0 0 3.6 1.8 1.8 0 0 0 0-3.6zM10 9h3v1.5C15 7.5 20 8 20 13v7h-3v-6c0-3.5-4-3.2-4 0v6h-3z"/></svg>LinkedIn</a>
-<a href="mailto:kevinroadev@gmail.com"><svg><use href="#mail"/></svg>Email</a>
-</div>
-</div>
-<div class="screen"><canvas width="200" height="168" aria-label="A smiling pixel art computer with a keyboard and mouse" role="img"></canvas></div>
-</section>
-<section id="about">
-<h2>About me</h2>
-<p>I build user interfaces at ARGO. Outside work, I switch between TypeScript and Rust to build developer tools, browser extensions, and desktop apps.</p>
-<p>I’m drawn to the details that make an interface feel familiar. For <a href="https://kevinroa.dev/cobble-ui/">Cobble UI</a>, that meant matching Minecraft’s menus down to the pixel. For <a href="https://github.com/Kevin-Roa/gl">gl</a>, it meant making a game just as easy to launch whether it came from Steam or an emulator.</p>
-</section>
-<section id="projects">
-<div class="heading"><h2>Selected projects</h2><a href="https://github.com/Kevin-Roa?tab=repositories">View all <svg><use href="#out"/></svg></a></div>
-<a class="project" href="https://github.com/Kevin-Roa/gl#readme">
-<svg class="art" viewBox="0 0 32 32"><path fill="#72ce88" d="M6 6h6v2h8V6h6v2h2v4h2v6h2v8h-7v-2h-2v-3H9v3H7v2H0v-8h2v-6h2V8h2z"/><path fill="#a6ffb4" d="M6 6h6v2h8V6h6v2h2v3H4V8h2z"/><path fill="#153928" d="M8 11h3v3h3v3h-3v3H8v-3H5v-3h3zm11 4h3v3h-3zm4-4h3v3h-3z"/></svg>
-<div><h3>gl</h3><p>A local game launcher that combines libraries from stores and emulators, merges duplicates, and tracks playtime.</p>
-<ul class="chips" aria-label="Technologies and skills"><li>Rust</li><li>GPUI</li><li>SQLite</li></ul></div>
-<svg aria-hidden="true"><use href="#out"/></svg></a>
-<a class="project" href="https://github.com/Kevin-Roa/crunchyroll-firefox-extension">
-<svg class="art" viewBox="0 0 32 32"><path fill="#79bafa" d="M3 4h26v2h2v17h-2v2H13v2h-3v2H6v-4H3v-2H1V6h2z"/><path fill="#c6e7ff" d="M3 4h26v3H3z"/><path fill="#16375d" d="M12 9h3v2h4v2h3v3h-3v2h-4v2h-3z"/></svg>
-<div><h3>Crunchyroll Discussions &amp; Sync</h3><p>Read r/anime threads beside the player and sync watch progress to MyAnimeList or AniList in Firefox and Chrome.</p>
-<ul class="chips" aria-label="Technologies and skills"><li>TypeScript</li><li>WebExtensions</li><li>REST APIs</li></ul></div>
-<svg aria-hidden="true"><use href="#out"/></svg></a>
-<article class="project">
-<svg class="art" viewBox="0 0 32 32"><path fill="#97c88a" d="M2 5h28v21H2z"/><path fill="#59945c" d="M2 9h4v3h5V9h8v5h4V9h7v17H2z"/><path fill="#bd916d" d="M2 14h4v3h5v-4h5v4h8v-5h6v16H2z"/><path fill="#815c4c" d="M2 21h5v4h4v-4h4v-4h4v5h5v-4h6v10H2z"/><path fill="#dfad80" d="M16 24h5v4h-5zm10-4h4v4h-4z"/></svg>
-<div><h3><a href="https://github.com/Kevin-Roa/cobble-ui">Cobble UI</a></h3><p>A React component library for building Minecraft-style interfaces.</p>
-<ul class="chips" aria-label="Technologies and skills"><li>React</li><li>TypeScript</li><li>UI components</li></ul><a class="demo" href="https://kevinroa.dev/cobble-ui/">Browse components ↗</a></div>
-<svg><use href="#out"/></svg></article>
-<article class="project">
-<svg class="art" viewBox="0 0 32 32"><path fill="#bb9eff" d="M13 2h6v5h-6zm-3 6h12v4H10zm-4 5h20v5H6zm4 6h12v4H10zm3 5h6v6h-6zM3 19h5v4H3zm21 0h5v4h-5z"/></svg>
-<div><h3><a href="https://github.com/Kevin-Roa/krasl">Krasl</a></h3><p>Mix Python, Lua, R, JavaScript, and TypeScript in one script and share variables across languages.</p>
-<ul class="chips" aria-label="Technologies and skills"><li>TypeScript</li><li>Node.js</li><li>Language design</li></ul><a class="demo" href="https://kevinroa.dev/krasl/">Explore Krasl ↗</a></div>
-<svg><use href="#out"/></svg></article>
-</section>
-<section id="experience"><div class="heading"><h2>Work experience</h2><a href="https://www.linkedin.com/in/kevinroa/details/experience/">LinkedIn <svg aria-hidden="true"><use href="#out"/></svg></a></div>
-<article class="job">
-  <h3>UX Software Engineer II <strong>· ARGO</strong></h3>
-  <div class="dates">Apr 2025 – Present<small id="tenure">1 yr 9 mos</small></div>
-  <p>I build and refine React interfaces for ARGO’s software, focusing on how users interact with each screen.</p>
-</article>
-<article class="job">
-  <h3>UX Software Engineer I <strong>· ARGO</strong></h3>
-  <div class="dates">Apr 2023 – Apr 2025<small>2 yrs 1 mo</small></div>
-  <p>I developed front-end features in React and worked with teammates to translate UX requirements into working interfaces.</p>
-</article>
-<article class="job">
-  <h3>UT Dallas Project Lead Developer <strong>· ARGO</strong></h3>
-  <div class="dates">Jan 2023 – May 2023<small>5 mos</small></div>
-  <p>I led a six-person team that built a prototype design system for ARGO using React, Material UI, and Storybook. We demonstrated the components in three apps. I automated testing, packaging, and publishing with GitHub Actions, npm, and Chromatic.</p>
-</article>
-<article class="job">
-  <h3>Frontend Intern <strong>· Rezuelve</strong></h3>
-  <div class="dates">Jul 2020 – Aug 2020<small>2 mos</small></div>
-  <p>I built 90% of the interface for a Vue.js prototype that helped Rezuelve win its first clients. I created reusable UIkit components and connected them to the backend with Axios and WebSockets.</p>
-</article>
-<article class="job">
-  <h3>QA Assistant <strong>· BELKEMM</strong></h3>
-  <div class="dates">Jul 2017 – Sep 2017<small>3 mos</small></div>
-  <p>I set up a lab to simulate pipeline conditions and test a leak detection device. I also tested the companion mobile app to verify that its features worked across those scenarios.</p>
-</article>
-</section>
-<section id="skills"><h2>Skillset</h2>
-<dl>
-<dt>Languages</dt><dd>TypeScript, JavaScript, Rust, Python, C++, C, Java, MIPS assembly</dd>
-<dt>Web &amp; mobile</dt><dd>React, React Native, Svelte, Vue, HTML, CSS, Material UI, UIkit, WebExtensions</dd>
-<dt>Desktop &amp; systems</dt><dd>GPUI, Unix, shell scripting, interprocess communication</dd>
-<dt>Runtime &amp; data</dt><dd>Node.js, REST APIs, Axios, WebSockets, SQLite, Zod, Jupyter, NLTK</dd>
-<dt>Developer tools</dt><dd>Git, Storybook, Chromatic, GitHub Actions, npm workspaces, Cargo, Turborepo, Changesets</dd>
-<dt>Machine learning</dt><dd>Image classification, feature extraction, clustering, dimensionality reduction</dd>
-</dl></section>
-<section id="school"><h2>Education &amp; coursework</h2>
-<article class="education">
-  <h3>The University of Texas at Dallas</h3>
-  <div class="dates">Aug 2019 – May 2023</div>
-  <p>B.S. in Software Engineering · Magna cum laude · 3.87/4.0 GPA</p>
-  <p>Focus on artificial intelligence and cognitive modeling.</p>
-</article>
-<a class="course" href="https://github.com/Kevin-Roa/cs4391-project"><span>CS 4391</span><div><h3>Computer Vision</h3><p>Classifying scenes with image histograms, SIFT features, and two different classifiers.</p>
-<ul class="chips" aria-label="Technologies and skills"><li>Python</li><li>SIFT</li><li>SVM</li></ul></div><svg aria-hidden="true"><use href="#out"/></svg></a>
-<a class="course" href="https://github.com/Kevin-Roa/cs4348-operating-systems"><span>CS 4348</span><div><h3>Operating Systems</h3><p>Simulating a CPU and memory in separate C++ processes that communicate through pipes.</p>
-<ul class="chips" aria-label="Technologies and skills"><li>C++</li><li>Unix</li><li>IPC</li></ul></div><svg aria-hidden="true"><use href="#out"/></svg></a>
-<a class="course" href="https://github.com/Kevin-Roa/cs4395-human-lang-tech"><span>CS 4395</span><div><h3>Natural Language Processing</h3><p>Python text processing, WordNet experiments, and a word guessing game.</p>
-<ul class="chips" aria-label="Technologies and skills"><li>Python</li><li>NLTK</li><li>WordNet</li></ul></div><svg aria-hidden="true"><use href="#out"/></svg></a>
-<details>
-<summary><span class="more">Show 4 more courses</span><span class="less">Show fewer courses</span></summary>
-<a class="course" href="https://github.com/Kevin-Roa/cs4375-machine-learning"><span>CS 4375</span><div><h3>Machine Learning</h3><p>Exploring regression, clustering, and dimensionality reduction in Jupyter notebooks.</p>
-<ul class="chips" aria-label="Technologies and skills"><li>Jupyter</li><li>PCA</li><li>k-means</li></ul></div><svg aria-hidden="true"><use href="#out"/></svg></a>
-<a class="course" href="https://github.com/Kevin-Roa/se3345-data-structures-algos"><span>SE 3345</span><div><h3>Data Structures &amp; Algorithmic Analysis</h3><p>Implementing a skip list, breadth-first search, and project scheduling algorithms in Java.</p>
-<ul class="chips" aria-label="Technologies and skills"><li>Java</li><li>Graph algorithms</li><li>Skip lists</li></ul></div><svg aria-hidden="true"><use href="#out"/></svg></a>
-<a class="course" href="https://github.com/Kevin-Roa/se3340-computer-architecture"><span>SE 3340</span><div><h3>Computer Architecture</h3><p>Drawing a square with an animated border and moving it with the keyboard in MIPS assembly.</p>
-<ul class="chips" aria-label="Technologies and skills"><li>MIPS assembly</li><li>MARS</li><li>Bitmap graphics</li></ul></div><svg aria-hidden="true"><use href="#out"/></svg></a>
-<a class="course" href="https://github.com/Kevin-Roa/cs3377-c-in-unix-env"><span>CS 3377</span><div><h3>C and C++ in a Unix Environment</h3><p>Writing shell scripts and experimenting with parallel processing in C and C++.</p>
-<ul class="chips" aria-label="Technologies and skills"><li>C</li><li>C++</li><li>Shell scripting</li></ul></div><svg aria-hidden="true"><use href="#out"/></svg></a>
-</details>
-<details class="background">
-<summary>Student organizations &amp; high school</summary>
-<p>At UT Dallas, I participated in Tau Beta Pi, the Association for Computing Machinery, Google Developer Student Club, and the Society of Professional Hispanic Engineers.</p>
-<article class="education">
-  <h3>Round Rock High School</h3>
-  <div class="dates">2015 – 2019</div>
-  <p>Academy of STEM · Academic honors · 3.96/4.0 GPA</p>
-  <p>Computer science, engineering, and game design.</p>
-</article>
-</details>
-</section>
+      <button id="sound" aria-label="Sound effects" aria-pressed="true" title="Mute sound effects">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M1 9h5V7h2V5h2V3h2v18h-2v-2H8v-2H6v-2H1z" />
+          <path class="waves" d="M14 8h2v2h2v4h-2v2h-2v-2h2v-4h-2zm3-4h2v2h2v2h2v8h-2v2h-2v2h-2v-2h2v-2h2V8h-2V6h-2z" />
+          <path class="mute" d="M15 8h2v2h-2zm6 0h2v2h-2zm-4 2h4v4h-4zm-2 4h2v2h-2zm6 0h2v2h-2z" />
+        </svg>
+      </button>
+      <button id="motion" aria-label="Pause motion">
+        <svg viewBox="0 0 24 24">
+          <path class="pause" d="M5 4h5v16H5zm9 0h5v16h-5z" />
+          <path class="play" d="M5 3h3v2h4v2h4v3h4v4h-4v3h-4v2H8v2H5z" />
+        </svg>
+      </button>
+      <button id="theme" aria-label="Switch to light mode">
+        <svg viewBox="0 0 24 24">
+          <path class="sun"
+            d="M11 0h2v4h-2zm0 20h2v4h-2zM0 11h4v2H0zm20 0h4v2h-4zM3 3h2v2h2v2H5V5H3zm16 0h2v2h-2v2h-2V5h2zM3 19h2v-2h2v2H5v2H3zm14-2h2v2h2v2h-2v-2h-2zM9 6h6v2h2v2h1v4h-1v2h-2v2H9v-2H7v-2H6v-4h1V8h2zm0 3v1H8v4h1v1h1v1h4v-1h1v-1h1v-4h-1V9h-1V8h-4v1z"
+            fill-rule="evenodd" />
+          <path class="moon" d="M10 2H7v2H5v2H3v3H2v7h2v3h3v2h10v-2h3v-3h2v-3h-4v2h-6v-2H9v-3H8V6h2z" />
+        </svg>
+      </button>
+    </nav>
+  </header>
+  <main>
+    <section class="hero">
+      <div>
+        <h1>Kevin Roa<span></span></h1>
+        <p class="role">UX Software Engineer II at <strong>ARGO</strong></p>
+        <div class="location">
+          <svg viewBox="0 0 24 24">
+            <path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z" />
+            <circle cx="12" cy="10" r="2.5" />
+          </svg>Richardson, TX
+        </div>
+        <div class="social">
+          <a href="https://github.com/Kevin-Roa"><svg>
+              <use href="#gh" />
+            </svg>GitHub</a>
+          <a href="https://www.linkedin.com/in/kevinroa"><svg viewBox="0 0 24 24" class="solid">
+              <path fill-rule="evenodd"
+                d="M1 1h22v22H1zM4 9h3v11H4zm1.5-5a1.8 1.8 0 1 0 0 3.6 1.8 1.8 0 0 0 0-3.6zM10 9h3v1.5C15 7.5 20 8 20 13v7h-3v-6c0-3.5-4-3.2-4 0v6h-3z" />
+            </svg>LinkedIn</a>
+          <a href="mailto:kevinroadev@gmail.com"><svg>
+              <use href="#mail" />
+            </svg>Email</a>
+        </div>
+      </div>
+      <div class="screen">
+        <canvas width="200" height="168" aria-label="A smiling pixel art computer with a keyboard and mouse"
+          role="img"></canvas>
+      </div>
+    </section>
+    <section id="about">
+      <h2>About me</h2>
+      <p>
+        I build user interfaces at ARGO. Outside work, I switch between
+        TypeScript and Rust to build developer tools, browser extensions, and
+        desktop apps.
+      </p>
+      <p>
+        I’m drawn to the details that make an interface feel familiar. For
+        <a href="https://kevinroa.dev/cobble-ui/">Cobble UI</a>, that meant
+        matching Minecraft’s menus down to the pixel. For
+        <a href="https://github.com/Kevin-Roa/gl">gl</a>, it meant making a
+        game just as easy to launch whether it came from Steam or an emulator.
+      </p>
+    </section>
+    <section id="projects">
+      <div class="heading">
+        <h2>Selected projects</h2>
+        <a href="https://github.com/Kevin-Roa?tab=repositories">View all
+          <svg>
+            <use href="#out" />
+          </svg></a>
+      </div>
+      <a class="project" href="https://github.com/Kevin-Roa/gl#readme">
+        <span class="art gl-mark" aria-hidden="true">gl_</span>
+        <div>
+          <h3>gl</h3>
+          <p>
+            A local game launcher that combines libraries from stores and
+            emulators, merges duplicates, and tracks playtime.
+          </p>
+          <ul class="chips" aria-label="Technologies and skills">
+            <li>Rust</li>
+            <li>GPUI</li>
+            <li>SQLite</li>
+          </ul>
+        </div>
+        <svg aria-hidden="true">
+          <use href="#out" />
+        </svg>
+      </a>
+      <a class="project" href="https://github.com/Kevin-Roa/crunchyroll-firefox-extension">
+        <img class="art" src="icons/crunchyroll.svg" alt="" />
+        <div>
+          <h3>Crunchyroll Discussions &amp; Sync</h3>
+          <p>
+            Read r/anime threads beside the player and sync watch progress to
+            MyAnimeList or AniList in Firefox and Chrome.
+          </p>
+          <ul class="chips" aria-label="Technologies and skills">
+            <li>TypeScript</li>
+            <li>WebExtensions</li>
+            <li>REST APIs</li>
+          </ul>
+        </div>
+        <svg aria-hidden="true">
+          <use href="#out" />
+        </svg>
+      </a>
+      <article class="project">
+        <img class="art stone" src="icons/cobble.svg" alt="" />
+        <div>
+          <h3>
+            <a href="https://github.com/Kevin-Roa/cobble-ui">Cobble UI</a>
+          </h3>
+          <p>
+            A React component library for building Minecraft-style interfaces.
+          </p>
+          <ul class="chips" aria-label="Technologies and skills">
+            <li>React</li>
+            <li>TypeScript</li>
+            <li>UI components</li>
+          </ul>
+          <a class="demo" href="https://kevinroa.dev/cobble-ui/">Browse components ↗</a>
+        </div>
+        <svg>
+          <use href="#out" />
+        </svg>
+      </article>
+      <article class="project">
+        <img class="art" src="icons/krasl.svg" alt="" />
+        <div>
+          <h3><a href="https://github.com/Kevin-Roa/krasl">Krasl</a></h3>
+          <p>
+            Mix Python, Lua, R, JavaScript, and TypeScript in one script and
+            share variables across languages.
+          </p>
+          <ul class="chips" aria-label="Technologies and skills">
+            <li>TypeScript</li>
+            <li>Node.js</li>
+            <li>Language design</li>
+          </ul>
+          <a class="demo" href="https://kevinroa.dev/krasl/">Explore Krasl ↗</a>
+        </div>
+        <svg>
+          <use href="#out" />
+        </svg>
+      </article>
+    </section>
+    <section id="experience">
+      <div class="heading">
+        <h2>Work experience</h2>
+        <a href="https://www.linkedin.com/in/kevinroa/details/experience/">LinkedIn
+          <svg aria-hidden="true">
+            <use href="#out" />
+          </svg></a>
+      </div>
+      <article class="job">
+        <h3>UX Software Engineer II <strong>· ARGO</strong></h3>
+        <div class="dates">
+          <time datetime="2025-04">Apr 2025</time> – Present<small id="tenure"></small>
+        </div>
+        <p>
+          I build and refine React interfaces for ARGO’s software, focusing on
+          how users interact with each screen.
+        </p>
+      </article>
+      <article class="job">
+        <h3>UX Software Engineer I <strong>· ARGO</strong></h3>
+        <div class="dates">Apr 2023 – Apr 2025<small>2 yrs 1 mo</small></div>
+        <p>
+          I developed front-end features in React and worked with teammates to
+          translate UX requirements into working interfaces.
+        </p>
+      </article>
+      <article class="job">
+        <h3>UT Dallas Project Lead Developer <strong>· ARGO</strong></h3>
+        <div class="dates">Jan 2023 – May 2023<small>5 mos</small></div>
+        <p>
+          I led a six-person team that built a prototype design system for
+          ARGO using React, Material UI, and Storybook. We demonstrated the
+          components in three apps. I automated testing, packaging, and
+          publishing with GitHub Actions, npm, and Chromatic.
+        </p>
+      </article>
+      <article class="job">
+        <h3>Frontend Intern <strong>· Rezuelve</strong></h3>
+        <div class="dates">Jul 2020 – Aug 2020<small>2 mos</small></div>
+        <p>
+          I built 90% of the interface for a Vue.js prototype that helped
+          Rezuelve win its first clients. I created reusable UIkit components
+          and connected them to the backend with Axios and WebSockets.
+        </p>
+      </article>
+      <article class="job">
+        <h3>QA Assistant <strong>· BELKEMM</strong></h3>
+        <div class="dates">Jul 2017 – Sep 2017<small>3 mos</small></div>
+        <p>
+          I set up a lab to simulate pipeline conditions and test a leak
+          detection device. I also tested the companion mobile app to verify
+          that its features worked across those scenarios.
+        </p>
+      </article>
+    </section>
+    <section id="skills">
+      <h2>Skillset</h2>
+      <dl>
+        <dt>Languages</dt>
+        <dd>
+          TypeScript, JavaScript, Rust, Python, C++, C, Java, MIPS assembly
+        </dd>
+        <dt>Web &amp; mobile</dt>
+        <dd>
+          React, React Native, Svelte, Vue, HTML, CSS, Material UI, UIkit,
+          WebExtensions
+        </dd>
+        <dt>Desktop &amp; systems</dt>
+        <dd>GPUI, Unix, shell scripting, interprocess communication</dd>
+        <dt>Runtime &amp; data</dt>
+        <dd>
+          Node.js, REST APIs, Axios, WebSockets, SQLite, Zod, Jupyter, NLTK
+        </dd>
+        <dt>Developer tools</dt>
+        <dd>
+          Git, Storybook, Chromatic, GitHub Actions, npm workspaces, Cargo,
+          Turborepo, Changesets
+        </dd>
+        <dt>Machine learning</dt>
+        <dd>
+          Image classification, feature extraction, clustering, dimensionality
+          reduction
+        </dd>
+      </dl>
+    </section>
+    <section id="school">
+      <h2>Education &amp; coursework</h2>
+      <article class="education">
+        <h3>The University of Texas at Dallas</h3>
+        <div class="dates">Aug 2019 – May 2023</div>
+        <p>B.S. in Software Engineering · Magna cum laude · 3.87/4.0 GPA</p>
+        <p>Focus on artificial intelligence and cognitive modeling.</p>
+      </article>
+      <a class="course" href="https://github.com/Kevin-Roa/cs4391-project"><span>CS 4391</span>
+        <div>
+          <h3>Computer Vision</h3>
+          <p>
+            Classifying scenes with image histograms, SIFT features, and two
+            different classifiers.
+          </p>
+          <ul class="chips" aria-label="Technologies and skills">
+            <li>Python</li>
+            <li>SIFT</li>
+            <li>SVM</li>
+          </ul>
+        </div>
+        <svg aria-hidden="true">
+          <use href="#out" />
+        </svg>
+      </a>
+      <a class="course" href="https://github.com/Kevin-Roa/cs4348-operating-systems"><span>CS 4348</span>
+        <div>
+          <h3>Operating Systems</h3>
+          <p>
+            Simulating a CPU and memory in separate C++ processes that
+            communicate through pipes.
+          </p>
+          <ul class="chips" aria-label="Technologies and skills">
+            <li>C++</li>
+            <li>Unix</li>
+            <li>IPC</li>
+          </ul>
+        </div>
+        <svg aria-hidden="true">
+          <use href="#out" />
+        </svg>
+      </a>
+      <a class="course" href="https://github.com/Kevin-Roa/cs4395-human-lang-tech"><span>CS 4395</span>
+        <div>
+          <h3>Natural Language Processing</h3>
+          <p>
+            Python text processing, WordNet experiments, and a word guessing
+            game.
+          </p>
+          <ul class="chips" aria-label="Technologies and skills">
+            <li>Python</li>
+            <li>NLTK</li>
+            <li>WordNet</li>
+          </ul>
+        </div>
+        <svg aria-hidden="true">
+          <use href="#out" />
+        </svg>
+      </a>
+      <details>
+        <summary>
+          <span class="more">Show 4 more courses</span><span class="less">Show fewer courses</span>
+        </summary>
+        <a class="course" href="https://github.com/Kevin-Roa/cs4375-machine-learning"><span>CS 4375</span>
+          <div>
+            <h3>Machine Learning</h3>
+            <p>
+              Exploring regression, clustering, and dimensionality reduction
+              in Jupyter notebooks.
+            </p>
+            <ul class="chips" aria-label="Technologies and skills">
+              <li>Jupyter</li>
+              <li>PCA</li>
+              <li>k-means</li>
+            </ul>
+          </div>
+          <svg aria-hidden="true">
+            <use href="#out" />
+          </svg>
+        </a>
+        <a class="course" href="https://github.com/Kevin-Roa/se3345-data-structures-algos"><span>SE 3345</span>
+          <div>
+            <h3>Data Structures &amp; Algorithmic Analysis</h3>
+            <p>
+              Implementing a skip list, breadth-first search, and project
+              scheduling algorithms in Java.
+            </p>
+            <ul class="chips" aria-label="Technologies and skills">
+              <li>Java</li>
+              <li>Graph algorithms</li>
+              <li>Skip lists</li>
+            </ul>
+          </div>
+          <svg aria-hidden="true">
+            <use href="#out" />
+          </svg>
+        </a>
+        <a class="course" href="https://github.com/Kevin-Roa/se3340-computer-architecture"><span>SE 3340</span>
+          <div>
+            <h3>Computer Architecture</h3>
+            <p>
+              Drawing a square with an animated border and moving it with the
+              keyboard in MIPS assembly.
+            </p>
+            <ul class="chips" aria-label="Technologies and skills">
+              <li>MIPS assembly</li>
+              <li>MARS</li>
+              <li>Bitmap graphics</li>
+            </ul>
+          </div>
+          <svg aria-hidden="true">
+            <use href="#out" />
+          </svg>
+        </a>
+        <a class="course" href="https://github.com/Kevin-Roa/cs3377-c-in-unix-env"><span>CS 3377</span>
+          <div>
+            <h3>C and C++ in a Unix Environment</h3>
+            <p>
+              Writing shell scripts and experimenting with parallel processing
+              in C and C++.
+            </p>
+            <ul class="chips" aria-label="Technologies and skills">
+              <li>C</li>
+              <li>C++</li>
+              <li>Shell scripting</li>
+            </ul>
+          </div>
+          <svg aria-hidden="true">
+            <use href="#out" />
+          </svg>
+        </a>
+      </details>
+      <details class="background">
+        <summary>Student organizations &amp; high school</summary>
+        <p>
+          At UT Dallas, I participated in Tau Beta Pi, the Association for
+          Computing Machinery, Google Developer Student Club, and the Society
+          of Professional Hispanic Engineers.
+        </p>
+        <article class="education">
+          <h3>Round Rock High School</h3>
+          <div class="dates">2015 – 2019</div>
+          <p>Academy of STEM · Academic honors · 3.96/4.0 GPA</p>
+          <p>Computer science, engineering, and game design.</p>
+        </article>
+      </details>
+    </section>
 
-<section id="contact"><h2>Get in touch</h2><div class="email"><a href="mailto:kevinroadev@gmail.com">kevinroadev@gmail.com <svg><use href="#out"/></svg></a><button id="copy" aria-live="polite">Copy email</button></div></section>
-</main>
-<footer>© <span></span> Kevin Roa<a href="#top">Back to top ↑</a></footer>
+    <section id="contact">
+      <h2>Get in touch</h2>
+      <div class="email">
+        <a href="mailto:kevinroadev@gmail.com">kevinroadev@gmail.com
+          <svg>
+            <use href="#out" />
+          </svg></a><button id="copy" aria-live="polite">Copy email</button>
+      </div>
+    </section>
+  </main>
+  <footer>© <span></span> Kevin Roa<a href="#top">Back to top ↑</a></footer>
 </body>
+
 </html>

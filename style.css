@@ -41,7 +41,7 @@ h2:before{content:">";color:var(--accent)}
 .heading svg{width:15px}
 .project{border-top:1px solid var(--line);padding:28px 0;gap:26px}
 .project:last-child, #about,#contact{border-bottom:1px solid var(--line)}
-.art{width:46px;height:46px;flex:none;stroke:none;shape-rendering:crispEdges}
+.art{width:48px;height:48px;flex:none}
 h3{font-size:21px;letter-spacing:-.035em;font-weight:570;transition:color .2s}
 .project p,#about p{color:var(--muted);line-height:1.6;margin-top:6px}
 
@@ -63,7 +63,7 @@ header{height:78px}header img{width:36px}nav{gap:clamp(12px,4vw,24px);font-size:
 h1{font-size:clamp(48px,14vw,76px)}.role{margin:12px 0;font-size:clamp(17px,5vw,22px)}
 .social,.location{justify-content:center}.location{font-size:12px}.social{margin-top:24px;font-size:14px;gap:18px}.social a{gap:6px}
 .screen{width:min(90%,340px)}h2{font-size:28px;gap:10px}.heading a{font-size:12px;gap:4px}
-.project{align-items:flex-start;padding:22px 0;gap:12px}.art{width:34px;height:34px}.project>svg:last-child{margin:4px 0 0 auto;width:17px}
+.project{align-items:flex-start;padding:22px 0;gap:12px}.art{width:32px;height:32px}.project>svg:last-child{margin:4px 0 0 auto;width:17px}
 h3{font-size:18px}.project p{font-size:14px}#about,#contact{padding:42px 0}#about p{font-size:16px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
@@ -219,3 +219,16 @@ details[open] .more,details:not([open]) .less{display:none}
   .chips{gap:5px}
   .chips li{font-size:11px;padding:2px 6px}
 }
+
+#sound svg{width:20px;height:20px}
+#sound[aria-pressed=true] .mute,#sound[aria-pressed=false] .waves{display:none}
+#sound[aria-pressed=false]{color:var(--muted)}
+#sound:hover{color:var(--accent)}
+.gl-mark{display:grid;place-items:center;color:var(--accent);font:400 24px/1 Consolas,Menlo,"DejaVu Sans Mono",monospace}
+.stone{image-rendering:pixelated}
+@media(max-width:720px){
+  .gl-mark{font-size:18px}
+
+}
+@media(max-width:370px){nav{gap:10px}}
+#sound[hidden]{display:none}
